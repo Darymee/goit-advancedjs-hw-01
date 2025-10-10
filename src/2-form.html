@@ -12,9 +12,23 @@
         <a href="/" class="back-link">Go back</a>
       </div>
     </header>
-    <main>
+    <main class="container">
       <h2>Feedback form</h2>
-      <ul class="gallery"></ul>
+      <form class="feedback-form" autocomplete="off">
+        <label class="feedback-label">
+          Email
+          <input type="email" name="email" autofocus class="feedback-input" />
+        </label>
+        <label class="feedback-label">
+          Message
+          <textarea
+            name="message"
+            rows="8"
+            class="feedback-textarea"
+          ></textarea>
+        </label>
+        <button type="submit" class="feedback-button">Submit</button>
+      </form>
     </main>
 
     <script type="module" src="./js/2-form.js"></script>
