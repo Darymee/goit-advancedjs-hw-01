@@ -1,8 +1,6 @@
 .back-link {
   position: relative;
-  display: inline-block;
   padding: 4px 8px;
-  margin-top: 32px;
   border: 1px solid;
   border-radius: 8px;
 }
@@ -26,4 +24,10 @@
 .back-link:hover::before {
   opacity: 1;
   animation-play-state: running;
+}
+
+.back-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
