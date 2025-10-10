@@ -4,8 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Form</title>
-    <script type="module" crossorigin src="/goit-advancedjs-hw-01/assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
-    <link rel="stylesheet" crossorigin href="/goit-advancedjs-hw-01/assets/styles-Cvh4Y8Eu.css">
+    <script type="module" crossorigin src="/goit-advancedjs-hw-01/2-form.js"></script>
+    <link rel="modulepreload" crossorigin href="/goit-advancedjs-hw-01/assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="stylesheet" crossorigin href="/goit-advancedjs-hw-01/assets/styles-1l5L1F0M.css">
   </head>
   <body>
     <header class="header">
@@ -13,9 +14,23 @@
         <a href="/" class="back-link">Go back</a>
       </div>
     </header>
-    <main>
+    <main class="container">
       <h2>Feedback form</h2>
-      <ul class="gallery"></ul>
+      <form class="feedback-form" autocomplete="off">
+        <label class="feedback-label">
+          Email
+          <input type="email" name="email" autofocus class="feedback-input" />
+        </label>
+        <label class="feedback-label">
+          Message
+          <textarea
+            name="message"
+            rows="8"
+            class="feedback-textarea"
+          ></textarea>
+        </label>
+        <button type="submit" class="feedback-button">Submit</button>
+      </form>
     </main>
 
   </body>
